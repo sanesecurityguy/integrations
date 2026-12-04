@@ -56,8 +56,8 @@ Download the integration files to your Wazuh manager:
 
 ```bash
 # Download scripts
-wget https://raw.githubusercontent.com/CamyMesa/MSTeams/refs/heads/main/custom-teams
-wget https://raw.githubusercontent.com/CamyMesa/MSTeams/refs/heads/main/custom-teams.py
+wget https://github.com/wazuh/integrations/raw/refs/heads/main/integrations/teams-workflow/custom-teams
+wget https://github.com/wazuh/integrations/raw/refs/heads/main/integrations/teams-workflow/custom-teams.py
 
 ```
 
